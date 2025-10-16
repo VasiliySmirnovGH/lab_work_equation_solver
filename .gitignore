@@ -1,0 +1,18 @@
+# Build files
+build/
+*.o
+*.exe
+equation_solver
+
+# Documentation
+docs/html/
+docs/latex/
+
+# Output files
+output/
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
